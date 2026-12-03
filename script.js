@@ -17,31 +17,38 @@
   function setTheme(theme) {
     if (theme === "light") {
       body.classList.add("light");
-      themeIcon.textContent = "☀️";
+      body.classList.remove("dark");
+      themeIcon.textContent = "🌙";
     } else {
       body.classList.remove("light");
-      themeIcon.textContent = "🌙";
+      body.classList.add("dark");
+      themeIcon.textContent = "☀️";
     }
     localStorage.setItem("theme", theme);
   }
 
   const savedTheme = localStorage.getItem("theme");
-  if (savedTheme) setTheme(savedTheme);
+  setTheme(savedTheme || "light");
 
   themeToggle.addEventListener("click", function () {
-    setTheme(body.classList.contains("light") ? "dark" : "light");
+    setTheme(body.classList.contains("dark") ? "light" : "dark");
   });
 
   // Mobile Menu
   hamburger.addEventListener("click", function () {
     hamburger.classList.toggle("active");
     navLinks.classList.toggle("open");
+    const isOpen = navLinks.classList.contains("open");
+    hamburger.setAttribute("aria-expanded", String(isOpen));
+    hamburger.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
   });
 
   navLinkEls.forEach(link => {
     link.addEventListener("click", function () {
       hamburger.classList.remove("active");
       navLinks.classList.remove("open");
+      hamburger.setAttribute("aria-expanded", "false");
+      hamburger.setAttribute("aria-label", "Open menu");
     });
   });
 

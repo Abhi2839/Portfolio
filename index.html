@@ -19,7 +19,10 @@
   <!-- Navbar -->
   <nav class="navbar" id="navbar">
     <div class="container nav-container">
-      <a href="#home" class="logo">Abhey Garg</a>
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">AG</span>
+        <span class="logo-name">Abhey Garg</span>
+      </a>
 
       <ul class="nav-links" id="nav-links">
         <li><a href="#about" class="nav-link">About</a></li>
@@ -35,7 +38,7 @@
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
           <span id="theme-icon">🌙</span>
         </button>
-        <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -45,47 +48,62 @@
 
   <!-- HERO -->
   <header class="hero" id="home">
-    <div class="hero-bg-animation">
-      <div class="floating-shape shape-1"></div>
-      <div class="floating-shape shape-2"></div>
-      <div class="floating-shape shape-3"></div>
-      <div class="floating-shape shape-4"></div>
-      <div class="floating-shape shape-5"></div>
-    </div>
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <p class="hero-greeting reveal-hero">COMPUTER SCIENCE STUDENT · AI/ML DEVELOPER</p>
+        <h1 class="hero-name reveal-hero">Abhey Garg</h1>
+        <div class="typing-wrapper reveal-hero">
+          <span class="typing-text" id="typing-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-description reveal-hero">
+          I build thoughtful software and practical machine learning projects, with a focus on clean code and useful experiences.
+        </p>
+        <div class="hero-buttons reveal-hero">
+          <a href="resume.pdf" download class="btn btn-primary">
+            <span>📄</span> Download Resume
+          </a>
+          <a href="mailto:gabhey2005@gmail.com" class="btn btn-secondary">
+            <span>✉️</span> Contact Me
+          </a>
+        </div>
 
-    <div class="hero-content">
-      <p class="hero-greeting reveal-hero">COMPUTER SCIENCE STUDENT · AI/ML DEVELOPER</p>
-      <h1 class="hero-name reveal-hero">Abhey Garg</h1>
-      <div class="typing-wrapper reveal-hero">
-        <span class="typing-text" id="typing-text"></span>
-        <span class="cursor">|</span>
-      </div>
-      <p class="hero-description reveal-hero">
-        I build thoughtful software and practical machine learning projects, with a focus on clean code and useful experiences.
-      </p>
-      <div class="hero-buttons reveal-hero">
-        <a href="resume.pdf" download class="btn btn-primary">
-          <span>📄</span> Download Resume
-        </a>
-        <a href="mailto:gabhey2005@gmail.com" class="btn btn-secondary">
-          <span>✉️</span> Contact Me
-        </a>
+        <div class="hero-stats reveal-hero">
+          <div class="stat">
+            <span class="stat-number" data-target="1200">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Problems Solved</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Languages</span>
+          </div>
+        </div>
       </div>
 
-      <div class="hero-stats reveal-hero">
-        <div class="stat">
-          <span class="stat-number" data-target="1200">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Problems Solved</span>
+      <aside class="hero-feature glass" aria-labelledby="hero-feature-title">
+        <div class="hero-feature-top">
+          <span>ACADEMIC SNAPSHOT</span>
+          <span>2023 — PRESENT</span>
         </div>
-        <div class="stat">
-          <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Projects Built</span>
+        <div class="hero-feature-mark" aria-hidden="true">AG</div>
+        <p class="hero-feature-kicker">LOVELY PROFESSIONAL UNIVERSITY</p>
+        <h2 id="hero-feature-title">Computer Science</h2>
+        <p class="hero-feature-description">
+          B.Tech student building practical software and AI projects while sharpening problem-solving skills.
+        </p>
+        <div class="hero-feature-metrics">
+          <div><strong>8.43</strong><span>current CGPA</span></div>
+          <div><strong>B.Tech</strong><span>degree</span></div>
+          <div><strong>Punjab</strong><span>based in India</span></div>
         </div>
-        <div class="stat">
-          <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Languages</span>
-        </div>
-      </div>
+        <a class="hero-feature-link" href="#education">
+          View education <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
     </div>
 
     <div class="scroll-indicator">
