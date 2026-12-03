@@ -48,6 +48,10 @@ python -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000) in a browser. You can also open `index.html` directly.
 
+## Deployment Security
+
+Netlify response headers are configured in [`_headers`](./_headers). Keep this file in the site's configured publish directory. This is a static site, so do not put API keys or other secrets in its public HTML, CSS, JavaScript, or deployed assets.
+
 ## Built With
 
 - HTML
