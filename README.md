@@ -7,7 +7,6 @@ A responsive personal portfolio showcasing my education, skills, coding profiles
 - [GitHub profile](https://github.com/Abhi2839)
 - [LinkedIn profile](https://www.linkedin.com/in/abhey-garg-032b53289/)
 - [Email](mailto:gabhey2005@gmail.com)
-- [Resume](./resume.pdf)
 
 ## Highlights
 
